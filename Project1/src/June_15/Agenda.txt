@@ -1,0 +1,42 @@
+
+
+functional
+Regression
+smoke
+
+===============
+Parametrization:--
+=======
+@Parameters
+@DataProvider
+
+@Parameters:--
+---------
+-- less inputs
+--- data dont change frequently
+-- XML file
+
+EG: browser selection--- chrome/ fF/ edge/ safari
+build
+https://www.facebook.com/
+
+ QA server ---https://www.facebookQA.com/ --- data is dummy
+ Stage server--https://www.facebookStage.com/ --- partial real data
+ UAT server ---https://www.facebookUAT.com/--- real data
+
+
+
+@DataProvider:-
+-------
+-- more inputs
+--- data  change frequently
+-- excel / Db
+
+Eg: login with 1000 customers
+
+
+
+
+
+
+

@@ -1,0 +1,75 @@
+
+selenium waits
+
+window handeling
+
+Action class
+=====================
+
+Testng
+==========================
+============================
+Synchronization-- the script execution should match the launched application
+
+Thread.sleep(1000);
+
+selenium waits:--
+------------
+Default wait in webdriver=0 sec
+
+  3 types of waits:-
+---
+
+ implicit wait:
+ -----------
+ common wait applied to entrire code/ prtoject
+ 
+ 
+ explicit wait :
+ --------
+ -- create  woit object
+ --- wait condition
+ 
+ polling time= 500 milliseconds
+ 
+ fluent wait:
+ -----------
+ customize the polling time.
+ 
+================================
+window / tabs handeling:
+
+
+======
+Action class:
+
+Perform advance action on webelemnets...
+
+sendkeys()--- type
+click()
+clear()
+submit()
+----------------
+IFrame -- inline frame
+===========
+
+ helps to add another HTML page on main HTML page.
+
+
+================
+TestNg
+
+Reports
+Test case
+ no need main()
+
+
+
+
+
+
+
+
+
+
+

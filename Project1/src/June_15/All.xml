@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite333">
+  <test thread-count="5" name="Testrrfff">
+    <classes>
+      <class name="June_15.VerificationDemo"/>
+      <class name="June_15.App1"/>
+      <class name="June_15.MultipleTc"/>
+    </classes>
+  </test> <!-- Testrrfff -->
+</suite> <!-- Suite333 -->

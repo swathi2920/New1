@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test1">
+    <classes>
+    
+      <class name="June_15.AnnotationsDEmo"/>
+     
+      
+    </classes>
+  </test> <!-- Test -->
+  
+   <test name="Test2">
+    <classes>
+    
+      
+      <class name="June_15.MultipleTc"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
